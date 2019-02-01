@@ -1,1 +1,5 @@
-Welcome to the environment wiki!
+Checklist test
+
+- [ ] a
+- [ ] b
+- [ ] c
